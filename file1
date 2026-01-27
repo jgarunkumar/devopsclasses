@@ -4,6 +4,7 @@ This is feature branch
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 =======
 >>>>>>> Stashed changes
 I have added some ore line in this file.
@@ -20,3 +21,8 @@ I have updated some more text on this line.
 
 
 this is the final line in this project
+=======
+I have added some ore line in this file.
+I have updated some more text on this line.
+I have added some more content in this file.
+>>>>>>> Stashed changes
