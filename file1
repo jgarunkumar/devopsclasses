@@ -3,11 +3,20 @@ updating second line
 This is feature branch
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+=======
+>>>>>>> Stashed changes
 I have added some ore line in this file.
+I have updated some more text on this line.
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
 =======
 I have updated some more text on this line.
 >>>>>>> Stashed changes
 =======
-I have updated some more text on this line.
 >>>>>>> Stashed changes
 
+
+
+
+this is the final line in this project
