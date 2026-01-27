@@ -1,5 +1,9 @@
 This is master branch
 updating second line
 This is feature branch
+<<<<<<< Updated upstream
 I have added some ore line in this file.
+=======
+I have updated some more text on this line.
+>>>>>>> Stashed changes
 
